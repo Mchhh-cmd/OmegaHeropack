@@ -1,0 +1,14 @@
+{
+  "name": "§6§lOmega Marvels Heropack§r",
+  "description": "§eInfinity Hulk, §bRune King Thor §eand the §dSentinels§e - Days of Future Past!§r",
+  "domain": "omega",
+  "watermark": "§6§lOmega Marvels§r",
+  "packFormat": 1,
+  "damageTypes": {
+    "GAMMA": "Gamma Radiation",
+    "ODINFORCE": "Odinforce",
+    "PLASMA": "Plasma"
+  },
+  "dataVars": {},
+  "alts": {}
+}

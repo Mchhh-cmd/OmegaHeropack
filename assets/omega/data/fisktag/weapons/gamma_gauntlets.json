@@ -1,0 +1,7 @@
+{
+  "name": "Gamma Gauntlets",
+  "holdingPose": "SINGLE",
+  "melee": {
+    "attackDamage": 13
+  }
+}

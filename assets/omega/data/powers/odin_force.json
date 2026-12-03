@@ -1,0 +1,95 @@
+{
+  "name": "Odinforce",
+  "modifiers": {
+    "fiskheroes:heat_vision": {
+      "damageProfile": {
+        "damage": 10.0,
+        "types": {
+          "ODINFORCE": 1.0,
+          "ELECTRICITY": 1.0
+        },
+        "properties": {}
+      },
+      "range": 48.0,
+      "radius": 0.25,
+      "soundEvents": {
+        "SHOOT": "fiskheroes:lightningbolt"
+      }
+    },
+    "fiskheroes:controlled_flight": {
+      "speed": 0.2,
+      "boostSpeed": 0.4,
+      "canBoost": true,
+      "barrelRoll": {
+        "duration": 14,
+        "speed": 0.12,
+        "drag": 0.03
+      },
+      "diveSpeedRetention": 0.5,
+      "collision": {
+        "blocks": {
+          "stopFlying": false,
+          "takeDamage": false
+        },
+        "entities": {
+          "stopFlying": false,
+          "dealDamage": true
+        }
+      },
+      "knockback": 0.5,
+      "soundEvents": {
+        "ENABLE": [
+          "fiskheroes:flight_loop",
+          "fiskheroes:flight_cape_loop"
+        ],
+        "BOOST": [
+          "fiskheroes:flight_boost",
+          "fiskheroes:flight_boost_super"
+        ],
+        "IMPACT_ENTITY": "fiskheroes:flight_impact_entity"
+      }
+    },
+    "fiskheroes:controlled_flight|boosted": {
+      "speed": 0.2,
+      "boostSpeed": 0.45,
+      "canBoost": true,
+      "barrelRoll": {
+        "duration": 14,
+        "speed": 0.12,
+        "drag": 0.03
+      },
+      "diveSpeedRetention": 0.5,
+      "collision": {
+        "blocks": {
+          "stopFlying": false,
+          "takeDamage": false
+        },
+        "entities": {
+          "stopFlying": false,
+          "dealDamage": true
+        }
+      },
+      "knockback": 0.7,
+      "soundEvents": {
+        "ENABLE": "fiskheroes:flight_boost_super"
+      }
+    },
+    "fiskheroes:leaping": {
+      "leapAmount": [2.0, 1.0]
+    },
+    "fiskheroes:regeneration": {
+      "factor": 2
+    },
+    "fiskheroes:projectile_immunity": {},
+    "fiskheroes:fire_immunity": {},
+    "fiskheroes:water_breathing": {},
+    "fiskheroes:damage_immunity": {
+      "damageType": "EXPLOSION"
+    },
+    "fiskheroes:damage_resistance": {
+      "damageType": "ELECTRICITY",
+      "factor": 0.0
+    },
+    "fiskheroes:arrow_catching": {}
+  }
+}

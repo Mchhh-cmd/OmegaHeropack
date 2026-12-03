@@ -1,0 +1,7 @@
+{
+  "name": "Sentinel Plasma Blade",
+  "holdingPose": "SINGLE",
+  "melee": {
+    "attackDamage": 12
+  }
+}

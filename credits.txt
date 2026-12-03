@@ -1,0 +1,3 @@
+Omega Marvels Heropack
+Characters: Infinity Hulk, Rune King Thor, Sentinels (Days of Future Past) - Marvel Comics
+Made with the FiskHeroes heropack JSON/JS format. Textures are generated placeholders.

@@ -1,0 +1,43 @@
+{
+  "name": "Infinity Hulk Physiology",
+  "modifiers": {
+    "fiskheroes:heat_vision": {
+      "damageProfile": {
+        "damage": 12.0,
+        "types": {
+          "GAMMA": 1.0,
+          "FIRE": 0.5
+        },
+        "properties": {
+          "COOK_ENTITY": true,
+          "HEAT_TRANSFER": 140
+        }
+      },
+      "range": 32.0,
+      "radius": 0.35,
+      "soundEvents": {
+        "SHOOT": "fiskheroes:heat_vision"
+      }
+    },
+    "fiskheroes:leaping": {
+      "leapAmount": [4.0, 3.0]
+    },
+    "fiskheroes:regeneration": {
+      "factor": 4
+    },
+    "fiskheroes:projectile_immunity": {},
+    "fiskheroes:fire_immunity": {},
+    "fiskheroes:damage_immunity": {
+      "damageType": "EXPLOSION"
+    },
+    "fiskheroes:damage_immunity|Bullets": {
+      "damageType": "BULLET"
+    },
+    "fiskheroes:potion_immunity": {
+      "potionEffects": [
+        "minecraft:poison",
+        "minecraft:wither"
+      ]
+    }
+  }
+}

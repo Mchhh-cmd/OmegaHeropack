@@ -1,0 +1,7 @@
+{
+  "name": "Mjolnir",
+  "holdingPose": "SINGLE",
+  "melee": {
+    "attackDamage": 16
+  }
+}
