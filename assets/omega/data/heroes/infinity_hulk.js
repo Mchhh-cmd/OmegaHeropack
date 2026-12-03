@@ -1,6 +1,6 @@
 function init(hero) {
     hero.setName("Infinity Hulk");
-    hero.setVersion("Marvel Comics");
+    hero.setVersion("What If...?");
     hero.setTier(10);
 
     hero.setChestplate("item.superhero_armor.piece.chestpiece");
@@ -11,25 +11,66 @@ function init(hero) {
 
     hero.addPowers("omega:infinity_hulk_physiology");
 
+    hero.addAttribute("FALL_RESISTANCE", 1.0, 1);
     hero.addAttribute("PUNCH_DAMAGE", 14.0, 0);
     hero.addAttribute("WEAPON_DAMAGE", 6.0, 0);
     hero.addAttribute("SPRINT_SPEED", 0.3, 1);
     hero.addAttribute("JUMP_HEIGHT", 2.0, 0);
-    hero.addAttribute("FALL_RESISTANCE", 1.0, 1);
-    hero.addAttribute("BASE_SPEED_LEVELS", 1.0, 0);
 
     hero.addKeyBind("HEAT_VISION", "Gamma Blast", 1);
-    hero.addKeyBind("SUPER_SPEED", "key.superSpeed", 2);
+    hero.addKeyBindFunc("func_HULK", hulkKey, "Transform", 2);
 
-    hero.setDefaultScale(1.25);
+    hero.addAttributeProfile("BANNER", bannerProfile);
+    hero.setAttributeProfile(getAttributeProfile);
+    hero.setModifierEnabled(isModifierEnabled);
+    hero.setKeyBindEnabled(isKeyBindEnabled);
+
+    hero.setDefaultScale(1.35);
     hero.setHasProperty(hasProperty);
 }
 
-function hasProperty(entity, property) {
-    switch (property) {
-        case "BREATHE_SPACE":
-            return true;
-        default:
-            return true;
+function hulkKey(player, manager) {
+    var flag = player.getData("omega:dyn/hulk");
+    manager.setData(player, "omega:dyn/hulk", !flag);
+    return true;
+}
+
+function bannerProfile(profile) {
+    profile.inheritDefaults();
+    profile.addAttribute("PUNCH_DAMAGE", 1.0, 0);
+    profile.addAttribute("WEAPON_DAMAGE", 0.0, 0);
+    profile.addAttribute("SPRINT_SPEED", -0.15, 1);
+    profile.addAttribute("JUMP_HEIGHT", 0.0, 0);
+}
+
+function getAttributeProfile(entity) {
+    return entity.getData("omega:dyn/hulk_timer") > 0 ? null : "BANNER";
+}
+
+function isModifierEnabled(entity, modifier) {
+    switch (modifier.name()) {
+    case "fiskheroes:heat_vision":
+        return entity.getData("omega:dyn/hulk_timer") > 0;
+    case "fiskheroes:leaping":
+    case "fiskheroes:regeneration":
+        return entity.getData("omega:dyn/hulk_timer") > 0;
+    default:
+        return true;
     }
+}
+
+function isKeyBindEnabled(entity, keyBind) {
+    switch (keyBind) {
+    case "func_HULK":
+        var timer = entity.getData("omega:dyn/hulk_timer");
+        return timer == 0 || timer == 1;
+    case "HEAT_VISION":
+        return entity.getData("omega:dyn/hulk_timer") > 0;
+    default:
+        return true;
+    }
+}
+
+function hasProperty(entity, property) {
+    return property == "BREATHE_SPACE";
 }

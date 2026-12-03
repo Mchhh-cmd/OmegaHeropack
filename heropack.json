@@ -9,6 +9,9 @@
     "ODINFORCE": "Odinforce",
     "PLASMA": "Plasma"
   },
-  "dataVars": {},
+  "dataVars": {
+    "hulk": {"type": "BOOLEAN", "resetWithoutSuit": false, "resetOnDeath": true},
+    "hulk_timer": {"type": "FLOAT_INTERP", "resetWithoutSuit": false, "resetOnDeath": true}
+  },
   "alts": {}
 }

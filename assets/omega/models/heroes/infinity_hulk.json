@@ -1,0 +1,52 @@
+{
+  "parent": "fiskheroes:hero_basic",
+  "resources": {
+    "layer1": "omega:infinity_hulk_layer1",
+    "layer2": "omega:infinity_hulk_layer2",
+    "banner": "omega:infinity_hulk_banner",
+    "banner2": "omega:infinity_hulk_banner_layer2"
+  },
+  "texture": {
+    "vars:HULK": {
+      "false": {
+        "renderLayer": {
+          "LEGGINGS": "banner2"
+        },
+        "default": "banner"
+      }
+    },
+    "renderLayer": {
+      "LEGGINGS": "layer2"
+    },
+    "default": "layer1"
+  },
+  "showModel": {
+    "head": ["HELMET", "CHESTPLATE"],
+    "headwear": ["HELMET", "CHESTPLATE"],
+    "body": ["CHESTPLATE", "LEGGINGS"],
+    "rightArm": ["CHESTPLATE"],
+    "leftArm": ["CHESTPLATE"],
+    "rightLeg": ["LEGGINGS", "BOOTS"],
+    "leftLeg": ["LEGGINGS", "BOOTS"]
+  },
+  "fixHatLayer": ["HELMET", "CHESTPLATE"],
+  "custom": {
+    "fiskheroes:heat_vision": {
+      "color": "0x39FF14",
+      "anchor": "head",
+      "beams": [
+        {
+          "firstPerson": [2.2, 0.0, 2.0],
+          "offset": [2.2, -3.3, -4.0],
+          "size": [2.5, 2.5]
+        }
+      ],
+      "mirror": true,
+      "renderer": "omega:gamma_blast",
+      "particleType": "fiskheroes:impact_heat_vision"
+    }
+  },
+  "vars": {
+    "HULK": "entity.getData('omega:dyn/hulk_timer') > 0"
+  }
+}

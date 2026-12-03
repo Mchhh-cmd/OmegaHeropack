@@ -1,20 +1,29 @@
 # Omega Marvels Heropack
 
-A heropack for **Fisk's Superheroes** (Minecraft Java Edition 1.7.10 + Forge).
+A heropack for **Fisk's Superheroes** (Minecraft Java Edition 1.7.10 + Forge),
+built for mod version **2.4.0**.
 
 ## Characters
 
 | Hero | Tier | Abilities | Tool |
 |------|------|-----------|------|
-| Infinity Hulk (`omega:infinity_hulk`) | 10 | Gamma Blast beam, mega leaps, gamma regeneration, bullet/explosion immunity, potion immunity | Gamma Gauntlets |
-| Rune King Thor (`omega:rune_king_thor`) | 10 | God Blast beam, full controlled flight with boost, Odinforce regeneration, lightning/explosion immunity | Mjolnir |
-| Sentinel (omega:sentinel) | 9 | Twin eye Plasma Beams, heavy controlled flight, metal skin, bullet/explosion immunity, arrow catching | Sentinel Plasma Blade |
+| Infinity Hulk (`omega:infinity_hulk`, *What If...?*) | 10 | Banner -> Hulk transformation (keybind 2), Gamma Blast eye beams, mega leaps, gamma regeneration, bullet/explosion immunity, potion immunity | Gamma Gauntlets |
+| Rune King Thor (`omega:rune_king_thor`) | 10 | God Blast beam, super speed toggle, full controlled flight with boost, Odinforce regeneration, lightning/explosion immunity | Mjolnir |
+| Sentinel (`omega:sentinel`) | 9 | Twin eye Plasma Beams, heavy controlled flight, metal skin, bullet/explosion immunity, arrow catching | Sentinel Plasma Blade |
 
-All three heroes get space breathing (BREATHE_SPACE) and a scaled model (Hulk 1.25x, Sentinel 1.6x).
+Sizes: Hulk 1.35x, Sentinel 1.8x, Thor 1.05x.
+
+## The Hulk transformation
+
+While wearing the Infinity Hulk suit you start as **Bruce Banner** (weak, slow).
+Press the **Transform** keybind (slot 2) to transform into the Hulk: big size,
+huge punch damage, gamma blasts, leaps and regeneration. Transform back the same
+way. The Banner/Hulk state is remembered even without the suit (but resets on
+death).
 
 ## Install
 
-1. Install [Fisk's Superheroes](https://www.curseforge.com/minecraft/mc-mods/fiskheroes) (1.7.10).
+1. Install [Fisk's Superheroes](https://www.curseforge.com/minecraft/mc-mods/fiskheroes) (1.7.10, 2.4.0+).
 2. Drop `omega-marvels-heropack.zip` (do **not** unzip) into your heropack folder
    (in game: Options -> HeroPacks -> Open heropack folder).
 3. Restart the game or run `/fiskheroes reload --resources`.
@@ -26,24 +35,27 @@ All three heroes get space breathing (BREATHE_SPACE) and a scaled model (Hulk 1.
 heropack.json
 heropack.png
 assets/omega/
-  data/heroes/*.js          hero definitions
-  data/powers/*.json        custom power sets (modifiers)
-  data/fisktag/weapons/*.json  melee tools (Mjolnir, Gamma Gauntlets, Sentinel Blade)
-  renderers/heroes/*.js     per-hero renderers (textures, beams, Thor's cape, flight anims)
-  models/beams/*.json       laser beam resources
-  textures/heroes/*.png     suit skins + cape
+  data/heroes/*.js              hero definitions (stats, keybinds, transformation logic)
+  data/powers/*.json            custom power sets (modifiers)
+  data/fisktag/weapons/*.json   melee tools (Mjolnir, Gamma Gauntlets, Sentinel Blade)
+  models/heroes/*.json          hero renderers (textures, beams, Thor's cape)
+  models/beams/*.json           laser beam resources
+  textures/heroes/*.png         suit skins + Banner skin + cape
+  textures/items/heroes/*.png   suit item icons (helmet/chest/legs/boots per hero)
   textures/fisktag/weapons/*.png  tool item icons
 ```
 
 ## Customization
 
-- Textures are simple generated placeholders - feel free to redraw the PNGs in
-  `textures/heroes/` (64x64 player-skin layout, cape is 64x32) and the tool icons
-  in `textures/fisktag/weapons/` (32x32). Keep the same file names.
+- Suit skins are in `textures/heroes/` (64x64 player-skin layout, cape is 64x32).
+  `infinity_hulk_banner*.png` are the pre-transformation Bruce Banner skins.
+- Suit inventory icons are in `textures/items/heroes/` (`_0` helmet, `_1`
+  chestplate, `_2` leggings, `_3` boots).
 - Ability numbers (damage, range, flight speed, leap height) live in
   `assets/omega/data/powers/*.json`.
 - Stats (punch damage, speed, jump) live in `assets/omega/data/heroes/*.js`.
-- Beam colors/size live in `assets/omega/models/beams/*.json` and the renderers.
+- Beam colors/size live in `assets/omega/models/beams/*.json` and the
+  `models/heroes/*.json` renderers.
 
 ## License
 

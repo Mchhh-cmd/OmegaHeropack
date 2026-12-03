@@ -1,6 +1,13 @@
 {
   "name": "Infinity Hulk Physiology",
   "modifiers": {
+    "fiskheroes:transformation": {
+      "transformation": {
+        "toggleData": "omega:dyn/hulk",
+        "timerData": "omega:dyn/hulk_timer",
+        "time": 10
+      }
+    },
     "fiskheroes:heat_vision": {
       "damageProfile": {
         "damage": 12.0,

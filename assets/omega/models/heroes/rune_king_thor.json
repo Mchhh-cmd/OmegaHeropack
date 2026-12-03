@@ -1,0 +1,38 @@
+{
+  "parent": "fiskheroes:hero_basic",
+  "resources": {
+    "layer1": "omega:rune_king_thor_layer1",
+    "layer2": "omega:rune_king_thor_layer2",
+    "cape": "omega:rune_king_thor_cape"
+  },
+  "showModel": {
+    "head": ["HELMET", "CHESTPLATE"],
+    "headwear": ["HELMET", "CHESTPLATE"],
+    "body": ["CHESTPLATE", "LEGGINGS"],
+    "rightArm": ["CHESTPLATE"],
+    "leftArm": ["CHESTPLATE"],
+    "rightLeg": ["LEGGINGS", "BOOTS"],
+    "leftLeg": ["LEGGINGS", "BOOTS"]
+  },
+  "fixHatLayer": ["HELMET", "CHESTPLATE"],
+  "custom": {
+    "fiskheroes:cape": {
+      "applicable": ["CHESTPLATE"],
+      "texture": "cape",
+      "length": 24
+    },
+    "fiskheroes:heat_vision": {
+      "color": "0xBFE8FF",
+      "anchor": "rightArm",
+      "beams": [
+        {
+          "firstPerson": [-4.5, 3.75, -8.0],
+          "offset": [-0.5, 9.0, 0.0],
+          "size": [3.0, 3.0]
+        }
+      ],
+      "renderer": "omega:god_blast",
+      "particleType": "fiskheroes:impact_charged_beam"
+    }
+  }
+}

@@ -19,15 +19,10 @@ function init(hero) {
 
     hero.addKeyBind("HEAT_VISION", "Plasma Beam", 1);
 
-    hero.setDefaultScale(1.6);
+    hero.setDefaultScale(1.8);
     hero.setHasProperty(hasProperty);
 }
 
 function hasProperty(entity, property) {
-    switch (property) {
-        case "BREATHE_SPACE":
-            return true;
-        default:
-            return true;
-    }
+    return property == "BREATHE_SPACE";
 }

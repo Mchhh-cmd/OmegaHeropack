@@ -1,0 +1,33 @@
+{
+  "parent": "fiskheroes:hero_basic",
+  "resources": {
+    "layer1": "omega:sentinel_layer1",
+    "layer2": "omega:sentinel_layer2"
+  },
+  "showModel": {
+    "head": ["HELMET", "CHESTPLATE"],
+    "headwear": ["HELMET", "CHESTPLATE"],
+    "body": ["CHESTPLATE", "LEGGINGS"],
+    "rightArm": ["CHESTPLATE"],
+    "leftArm": ["CHESTPLATE"],
+    "rightLeg": ["LEGGINGS", "BOOTS"],
+    "leftLeg": ["LEGGINGS", "BOOTS"]
+  },
+  "fixHatLayer": ["HELMET", "CHESTPLATE"],
+  "custom": {
+    "fiskheroes:heat_vision": {
+      "color": "0xFF6EC7",
+      "anchor": "head",
+      "beams": [
+        {
+          "firstPerson": [2.2, 0.0, 2.0],
+          "offset": [2.2, -3.3, -4.0],
+          "size": [2.0, 1.5]
+        }
+      ],
+      "mirror": true,
+      "renderer": "omega:sentinel_beam",
+      "particleType": "fiskheroes:impact_heat_vision"
+    }
+  }
+}

@@ -13,22 +13,17 @@ function init(hero) {
 
     hero.addAttribute("PUNCH_DAMAGE", 11.0, 0);
     hero.addAttribute("WEAPON_DAMAGE", 8.0, 0);
-    hero.addAttribute("SPRINT_SPEED", 0.2, 1);
     hero.addAttribute("JUMP_HEIGHT", 1.0, 0);
     hero.addAttribute("FALL_RESISTANCE", 1.0, 1);
-    hero.addAttribute("BASE_SPEED_LEVELS", 1.0, 0);
+    hero.addAttribute("BASE_SPEED_LEVELS", 4.0, 0);
 
     hero.addKeyBind("HEAT_VISION", "God Blast", 1);
+    hero.addKeyBind("SUPER_SPEED", "key.superSpeed", 2);
 
     hero.setDefaultScale(1.05);
     hero.setHasProperty(hasProperty);
 }
 
 function hasProperty(entity, property) {
-    switch (property) {
-        case "BREATHE_SPACE":
-            return true;
-        default:
-            return true;
-    }
+    return property == "BREATHE_SPACE";
 }
