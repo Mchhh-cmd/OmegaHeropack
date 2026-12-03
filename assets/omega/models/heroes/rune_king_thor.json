@@ -33,6 +33,32 @@
       ],
       "renderer": "omega:god_blast",
       "particleType": "fiskheroes:impact_charged_beam"
+    },
+    "fiskheroes:lightning_cast": {
+      "color": "0xD9FFFF",
+      "anchor": "rightArm",
+      "beams": [
+        {
+          "firstPerson": [-8.0, 4.5, -10.0],
+          "offset": [-0.5, 9.0, 0.0],
+          "size": [0.75, 0.75]
+        }
+      ],
+      "renderer": "fiskheroes:lightning_cast",
+      "particleType": "fiskheroes:impact_charged_beam"
+    },
+    "fiskheroes:charged_beam": {
+      "color": "0xFFFFFF",
+      "anchor": "rightArm",
+      "beams": [
+        {
+          "firstPerson": [-4.5, 3.75, -8.0],
+          "offset": [-0.5, 9.0, 0.0],
+          "size": [3.0, 3.0]
+        }
+      ],
+      "renderer": "omega:god_blast",
+      "particleType": "fiskheroes:impact_charged_beam"
     }
   }
 }

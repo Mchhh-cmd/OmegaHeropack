@@ -19,6 +19,7 @@ function init(hero) {
 
     hero.addKeyBind("HEAT_VISION", "God Blast", 1);
     hero.addKeyBind("SUPER_SPEED", "key.superSpeed", 2);
+    hero.addKeyBind("CHARGED_BEAM", "Odin Blast", 3);
 
     hero.setDefaultScale(1.05);
     hero.setHasProperty(hasProperty);

@@ -78,6 +78,43 @@
         "ENABLE": "fiskheroes:flight_boost_super"
       }
     },
+    "fiskheroes:lightning_cast": {
+      "damageProfile": {
+        "damage": 12.0,
+        "types": {
+          "ELECTRICITY": 1.0,
+          "MAGIC": 1.0
+        },
+        "properties": {
+          "COOK_ENTITY": true,
+          "LIGHTNING_STRIKE": 0.25
+        }
+      },
+      "range": 64.0,
+      "chainRadius": 3.0,
+      "cooldownTime": 20,
+      "soundEvents": {
+        "SHOOT": "fiskheroes:lightning_cast"
+      }
+    },
+    "fiskheroes:charged_beam": {
+      "damageProfile": {
+        "damage": 14.0,
+        "types": {
+          "ODINFORCE": 1.0,
+          "MAGIC": 0.5
+        },
+        "properties": {
+          "COOK_ENTITY": true,
+          "HEAT_TRANSFER": 20
+        }
+      },
+      "chargeTime": 20,
+      "duration": 40,
+      "cooldownTime": 40,
+      "range": 64.0,
+      "radius": 0.3
+    },
     "fiskheroes:leaping": {
       "leapAmount": [2.0, 1.0]
     },

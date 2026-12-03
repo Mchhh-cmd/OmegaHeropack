@@ -18,7 +18,8 @@ function init(hero) {
     hero.addAttribute("JUMP_HEIGHT", 2.0, 0);
 
     hero.addKeyBind("HEAT_VISION", "Gamma Blast", 1);
-    hero.addKeyBindFunc("func_HULK", hulkKey, "Transform", 2);
+    hero.addKeyBind("GROUND_SMASH", "Thunderclap", 2);
+    hero.addKeyBindFunc("func_HULK", hulkKey, "Transform", 3);
 
     hero.addAttributeProfile("BANNER", bannerProfile);
     hero.setAttributeProfile(getAttributeProfile);
@@ -65,6 +66,7 @@ function isKeyBindEnabled(entity, keyBind) {
         var timer = entity.getData("omega:dyn/hulk_timer");
         return timer == 0 || timer == 1;
     case "HEAT_VISION":
+    case "GROUND_SMASH":
         return entity.getData("omega:dyn/hulk_timer") > 0;
     default:
         return true;

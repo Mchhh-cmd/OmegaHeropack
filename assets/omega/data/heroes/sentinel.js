@@ -18,6 +18,8 @@ function init(hero) {
     hero.addAttribute("FALL_RESISTANCE", 1.0, 1);
 
     hero.addKeyBind("HEAT_VISION", "Plasma Beam", 1);
+    hero.addKeyBind("ENERGY_PROJECTION", "Plasma Volley", 2);
+    hero.addKeyBind("CHARGED_BEAM", "Plasma Cannon", 3);
 
     hero.setDefaultScale(1.8);
     hero.setHasProperty(hasProperty);

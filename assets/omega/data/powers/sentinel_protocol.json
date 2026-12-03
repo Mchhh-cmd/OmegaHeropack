@@ -76,6 +76,42 @@
         "ENABLE": "fiskheroes:flight_boost_super"
       }
     },
+    "fiskheroes:energy_projection": {
+      "damageProfile": {
+        "damage": 7.0,
+        "types": {
+          "PLASMA": 1.0,
+          "ENERGY": 0.5
+        },
+        "properties": {
+          "COOK_ENTITY": true,
+          "HEAT_TRANSFER": 80
+        }
+      },
+      "range": 16.0,
+      "radius": 0.15,
+      "soundEvents": {
+        "BEAM_AMBIENT": "fiskheroes:energy_projection"
+      }
+    },
+    "fiskheroes:charged_beam": {
+      "damageProfile": {
+        "damage": 13.0,
+        "types": {
+          "PLASMA": 1.0,
+          "ENERGY": 0.5
+        },
+        "properties": {
+          "COOK_ENTITY": true,
+          "HEAT_TRANSFER": 20
+        }
+      },
+      "chargeTime": 25,
+      "duration": 40,
+      "cooldownTime": 60,
+      "range": 64.0,
+      "radius": 0.35
+    },
     "fiskheroes:leaping": {
       "leapAmount": [3.0, 1.5]
     },

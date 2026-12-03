@@ -26,6 +26,19 @@
         "SHOOT": "fiskheroes:heat_vision"
       }
     },
+    "fiskheroes:ground_smash": {
+      "damageProfile": {
+        "damage": 14.0,
+        "types": {
+          "EXPLOSION": 1.0,
+          "GAMMA": 0.5
+        }
+      },
+      "radius": 4.0,
+      "knockback": 3.5,
+      "cooldownTime": 40,
+      "canDoGriefing": true
+    },
     "fiskheroes:leaping": {
       "leapAmount": [4.0, 3.0]
     },
